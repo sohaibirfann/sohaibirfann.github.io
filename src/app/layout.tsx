@@ -19,7 +19,6 @@ import "./styles/photos-index.css";
 import "./styles/photos-gallery.css";
 import "./styles/lightbox.css";
 
-// Slab serif headlines + typewriter accent, after joseocando.com.
 const display = Zilla_Slab({
   subsets: ["latin"],
   variable: "--font-display",
